@@ -1,0 +1,2 @@
+import type { Config } from 'tailwindcss';
+const config:Config={content:['./app/**/*.{js,ts,jsx,tsx,mdx}','./components/**/*.{js,ts,jsx,tsx,mdx}','./data/**/*.{js,ts,jsx,tsx,mdx}'],theme:{extend:{colors:{cream:'#fbf7ef',ink:'#241f1a',maroon:'#7d2630',saffron:'#d28a35',gold:'#c99b45',line:'#eadfce'},fontFamily:{sans:['DM Sans','sans-serif'],serif:['Playfair Display','serif']}}},plugins:[]};export default config;
